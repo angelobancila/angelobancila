@@ -1,16 +1,19 @@
-## Hi there 👋
+# Angelo Bancila
 
-<!--
-**angelobancila/angelobancila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cyber Security professional transitioning into Security Operations.
 
-Here are some ideas to get you started:
+## Certifications
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA PenTest+
+- CompTIA A+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+- Windows Security Event Analysis
+- SIEM Monitoring (Wazuh)
+- Authentication Investigation
+- Log Correlation
+- Incident Triage
+
+## Current Objective
+Seeking an entry-level SOC Analyst role in London.
