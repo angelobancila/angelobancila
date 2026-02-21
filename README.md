@@ -1,6 +1,6 @@
 # Angelo Bancila
 
-Cyber Security professional transitioning into Security Operations.
+Junior SOC-focused Cyber Security professional based in London, actively transitioning into Security Operations.
 
 ## Certifications
 - CompTIA Security+
